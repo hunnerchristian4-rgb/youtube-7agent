@@ -1,2 +1,4 @@
 slot_et,platform,channel_id,asset,state,url,checked_utc
-2026-12-27 02:31,youtube,UNPINNED,first-video,planned,,2026-12-27T02:31:15.804048+00:00
+2026-12-27 02:31,youtube,UCv4lITEbkA1TKXX2uVnTvtw,first-video,planned,,2026-12-27T02:31:15.804048+00:00
+2026-12-27 00:21,youtube,UCv4lITEbkA1TKXX2uVnTvtw,past-limit-first-long,uploaded,https://youtu.be/_O6i2VuanpA,2026-12-27T05:21:00+00:00
+2026-12-27 00:21,youtube,UCv4lITEbkA1TKXX2uVnTvtw,past-limit-first-short,uploaded,https://youtu.be/qLv0tpSpv3M,2026-12-27T05:21:00+00:00

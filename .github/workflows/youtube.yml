@@ -13,7 +13,7 @@ jobs:
         env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"}
         run: |
           for v in YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do [ -z "${!v}" ] && echo "FAIL missing $v" && exit 1; done
-          python3 pipeline.py upload
+          python3 upload.py output/past-limit-first /dev/null
       - run: python3 pipeline.py run
       - uses: actions/upload-artifact@v4
         with: {name: video-package, path: output/}
