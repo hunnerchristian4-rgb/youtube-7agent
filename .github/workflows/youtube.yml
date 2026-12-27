@@ -1,0 +1,19 @@
+name: youtube-7agent
+on:
+  schedule: [{cron: "0 17 * * *"}]  # 12:00 ET approx
+  workflow_dispatch: {inputs: {dry_run: {default: "true"}}}
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q pillow
+      - name: Fail loud on missing core secrets (upload mode only)
+        if: github.event.inputs.dry_run == 'false'
+        env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"}
+        run: |
+          for v in YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do [ -z "${!v}" ] && echo "FAIL missing $v" && exit 1; done
+          python3 pipeline.py upload
+      - run: python3 pipeline.py run
+      - uses: actions/upload-artifact@v4
+        with: {name: video-package, path: output/}

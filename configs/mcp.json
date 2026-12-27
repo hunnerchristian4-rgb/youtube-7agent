@@ -1,0 +1,1 @@
+{"mcpServers":{"youtube-7agent":{"command":"python3","args":["pipeline.py","run"]}}}
