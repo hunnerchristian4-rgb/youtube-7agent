@@ -2,9 +2,11 @@ slot_et,platform,channel_id,asset,state,url,checked_utc
 2026-12-27 02:31,youtube,UCv4lITEbkA1TKXX2uVnTvtw,first-video,planned,,2026-12-27T02:31:15.804048+00:00
 2026-12-27 00:21,youtube,UCv4lITEbkA1TKXX2uVnTvtw,past-limit-first-long,uploaded,https://youtu.be/_O6i2VuanpA,2026-12-27T05:21:00+00:00
 2026-12-27 00:21,youtube,UCv4lITEbkA1TKXX2uVnTvtw,past-limit-first-short,uploaded,https://youtu.be/qLv0tpSpv3M,2026-12-27T05:21:00+00:00
-2026-12-27 01:10,youtube,UCv4lITEbkA1TKXX2uVnTvtw,the-archive-iii-unlisted,uploaded,https://youtu.be/lHKYdRS0-Q0,2026-12-27T06:10:20Z
+2026-12-27 01:10,youtube,UCv4lITEbkA1TKXX2uVnTvtw,the-archive-iii,public,https://youtu.be/lHKYdRS0-Q0,2026-12-27T16:15:18Z
 2026-12-27 10:45,youtube,UCv4lITEbkA1TKXX2uVnTvtw,v2-long,live,https://youtu.be/boiPzijhn4c,2026-12-27T15:45:00Z
 2026-12-27 10:45,youtube,UCv4lITEbkA1TKXX2uVnTvtw,v2-short,live,https://youtu.be/4wCu_Ob02U8,2026-12-27T15:45:00Z
 2026-12-27 10:56,youtube,UCv4lITEbkA1TKXX2uVnTvtw,archive-iii-short-2-launch,public,https://youtu.be/8Rd0eYTiBu8,2026-12-27T15:56:00Z
 2026-12-27 10:56,youtube,UCv4lITEbkA1TKXX2uVnTvtw,archive-iii-short-1-cosmos,public,https://youtu.be/vDw5VOTVEkI,2026-12-27T15:56:00Z
 2026-12-27 10:57,youtube,UCv4lITEbkA1TKXX2uVnTvtw,archive-iii-short-3-earth,public,https://youtu.be/3nylyIXSyQY,2026-12-27T15:57:00Z
+2026-12-27 11:43,youtube,UCv4lITEbkA1TKXX2uVnTvtw,ep2-moon-gone-long,public,https://youtu.be/ulifWMgf0ZI,2026-12-27T16:43:00Z
+2026-12-27 11:43,youtube,UCv4lITEbkA1TKXX2uVnTvtw,ep2-moon-gone-short,public,https://youtu.be/EvqwXQiuc1k,2026-12-27T16:43:00Z

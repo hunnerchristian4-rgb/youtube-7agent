@@ -27,11 +27,12 @@ def main():
     if acting!=PINNED: raise SystemExit(f"BLOCKED mismatch acting {acting} != pinned {PINNED}, nothing uploaded")
     seo=json.loads((pkg/"seo.json").read_text())
     results={}
-    for kind,fn,tkey in [("long","long.mp4","title"),("short","short.mp4","short_title")]:
+    kinds=seo.get("upload_kinds",["long","short"])
+    for kind,fn,tkey in [k for k in [("long","long.mp4","title"),("short","short.mp4","short_title")] if k[0] in kinds]:
         f=pkg/fn
         if not f.exists(): print(f"skip {kind} missing"); continue
         meta={"snippet":{"title":seo[tkey][:100],"description":seo["description"][:4900],"tags":seo["tags"],"categoryId":seo.get("category_id","27")},
-              "status":{"privacyStatus":os.environ.get("YT_PRIVACY",seo.get("privacy","unlisted")),"selfDeclaredMadeForKids":False,"containsSyntheticMedia":True}}
+              "status":{"privacyStatus":os.environ.get("YT_PRIVACY",seo.get("privacy","unlisted")),"selfDeclaredMadeForKids":False,"containsSyntheticMedia":bool(seo.get("synthetic_media",True)),"embeddable":True,"publicStatsViewable":True}}
         _,headers,_=req("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
             json.dumps(meta).encode(),{**H,"Content-Type":"application/json","X-Upload-Content-Length":str(f.stat().st_size),"X-Upload-Content-Type":"video/mp4"},"POST")
         loc=headers.get("Location") or headers.get("location")
