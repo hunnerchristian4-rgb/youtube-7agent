@@ -1,1 +1,2 @@
-# Agent: edit — see pipeline.py::edit
+# Agent: edit — V2 RECIPE
+Hook in frame one (number/stakes on screen), title hit ~0:15, cut per narration line (visual change every 2-7s), 15-25 shots per ~2min, burned-in captions bottom-third, ducked music bed + sound design under narration, consistent grade + vignette, loudness ~-16 LUFS. Native res only — never upscale and call it 4K. QC: contact sheet inspected, no black/frozen segments, quality_gate.py PASS before upload.

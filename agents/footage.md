@@ -1,1 +1,2 @@
-# Agent: footage — see pipeline.py::footage
+# Agent: footage — V2 RECIPE (2026-12-27, Hunter-approved bar)
+Real motion video only: NASA/ESA/NOAA PD or CC clips (ISS timelapses, satellite animation, real waves/aurora). ZERO AI visuals, ZERO still-photo slideshow/Ken Burns as main event. Every clip credited in seo.json description with license + source URL. footage.json manifest lists each clip (type: video, source, license). If no real clip exists for a beat, restructure the beat — never substitute a still or AI clip.

@@ -31,15 +31,15 @@ def main():
         f=pkg/fn
         if not f.exists(): print(f"skip {kind} missing"); continue
         meta={"snippet":{"title":seo[tkey][:100],"description":seo["description"][:4900],"tags":seo["tags"],"categoryId":seo.get("category_id","27")},
-              "status":{"privacyStatus":"unlisted","selfDeclaredMadeForKids":False,"containsSyntheticMedia":True}}
+              "status":{"privacyStatus":os.environ.get("YT_PRIVACY",seo.get("privacy","unlisted")),"selfDeclaredMadeForKids":False,"containsSyntheticMedia":True}}
         _,headers,_=req("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
             json.dumps(meta).encode(),{**H,"Content-Type":"application/json","X-Upload-Content-Length":str(f.stat().st_size),"X-Upload-Content-Type":"video/mp4"},"POST")
         loc=headers.get("Location") or headers.get("location")
         if not loc: raise SystemExit(f"FAIL {kind} no resumable location")
         _,_,body=req(loc,f.read_bytes(),{"Content-Type":"video/mp4"},"PUT")
         vid=json.loads(body)["id"]; url=f"https://youtu.be/{vid}"
-        print(f"uploaded {kind} {url} unlisted")
-        results[kind]={"video_id":vid,"url":url,"privacy":"unlisted"}
+        print(f"uploaded {kind} {url} {meta['status']['privacyStatus']}")
+        results[kind]={"video_id":vid,"url":url,"privacy":meta["status"]["privacyStatus"]}
         if kind=="long" and (pkg/"thumbnail.jpg").exists():
             try:
                 req(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",(pkg/"thumbnail.jpg").read_bytes(),{**H,"Content-Type":"image/jpeg"},"POST")

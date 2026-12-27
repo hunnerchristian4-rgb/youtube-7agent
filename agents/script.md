@@ -1,2 +1,2 @@
-# Agent: script — see pipeline.py::script
-Default (core): space/what-if minute-by-minute escalation, real sourced numbers only. LateAgain topics route to the occasional-series branch with locked numbers and the never-"insider trading/corrupt/fined" guardrail.
+# Agent: script — V2 RECIPE
+Tight what-if script, correct physics, every number real and sourced, nuance preserved (e.g. magnetosphere = slow dynamo death, not instant shield loss). Hook line first, escalation beats, no invented figures — flag unverifiable numbers instead. Synthetic narration disclosed in description + containsSyntheticMedia flag. LateAgain occasional series: locked numbers, never insider trading/corrupt/fined, subject to $200 fee.

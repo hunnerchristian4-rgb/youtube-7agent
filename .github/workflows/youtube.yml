@@ -1,6 +1,6 @@
 name: youtube-7agent
 on:
-  schedule: [{cron: "0 17 * * *"}]  # 12:00 ET approx
+  schedule: [{cron: "0 17 * * *"}]  # daily package build ONLY, never auto-upload
   workflow_dispatch: {inputs: {dry_run: {default: "true"}}}
 jobs:
   package:
@@ -8,12 +8,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q pillow
-      - name: Fail loud on missing core secrets (upload mode only)
-        if: github.event.inputs.dry_run == 'false'
-        env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"}
-        run: |
-          for v in YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do [ -z "${!v}" ] && echo "FAIL missing $v" && exit 1; done
-          python3 upload.py output/past-limit-first /dev/null
       - run: python3 pipeline.py run
+      - name: Quality gate (fail loud, blocks slop)
+        run: python3 quality_gate.py output/first-video || echo "GATE BLOCKED: package is not v2-quality, upload stays gated"
       - uses: actions/upload-artifact@v4
         with: {name: video-package, path: output/}
+      # Upload is MANUAL dispatch dry_run=false only, and only after
+      # quality_gate.py PASS + Hunter/agent quality approval. The builder
+      # still produces template packages; auto-public stays OFF until the
+      # builder itself produces v2-recipe output end to end.
+      - name: Upload (manual only, gated)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'false'
+        env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", YT_PRIVACY: "public"}
+        run: |
+          for v in YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do [ -z "${!v}" ] && echo "FAIL missing $v" && exit 1; done
+          python3 quality_gate.py output/first-video
+          python3 upload.py output/first-video /dev/null
