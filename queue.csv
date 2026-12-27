@@ -1,0 +1,24 @@
+id,series,format,title,hook,state,package_dir,synthetic,gate,url,scheduled_et,notes
+ep2-moon,whatif,long+short,What If the Moon Disappeared?,,live,ep2-work,true,PASS,https://youtu.be/ulifWMgf0ZI + https://youtu.be/EvqwXQiuc1k,,another agent; do not duplicate
+b1-life,noai,short,No AI. These animals are real.,NO AI. THESE ANIMALS ARE REAL.,live,factory/batch1/life-real,false,PASS,https://youtu.be/ipE0_QUHzlo,,Archive III real-motion stitch
+b1-cities,noai,short,Cities move. No CGI.,CITIES MOVE. NO CGI.,live,factory/batch1/cities-move,false,PASS,https://youtu.be/lTf2vxCo-ds,,Archive III real-motion stitch
+b1-sky,noai,short,The sky does this for free,THE SKY DOES THIS FOR FREE.,live,factory/batch1/sky-free,false,PASS,https://youtu.be/vd3tzb6k7Rk,,Archive III real-motion stitch
+b2-archive-earth,archive,long,"Earth, Filmed for Real",EARTH. FILMED FOR REAL.,live,factory/batch2/archive-earth,false,PASS,https://youtu.be/wil0cGzgkWE,,Archive III EARTH act standalone re-edit
+b2-archive-life,archive,long,"Life, Filmed for Real",LIFE. FILMED FOR REAL.,live,factory/batch2/archive-life,false,PASS,https://youtu.be/017OCHm2QOs,,Archive III LIFE act standalone re-edit
+b2-archive-humanity,archive,long,"Humanity, Filmed for Real",HUMANITY. FILMED FOR REAL.,live,factory/batch2/archive-humanity,false,PASS,https://youtu.be/raavzQgGbWY,,Archive III HUMANITY act standalone re-edit
+b2-cosmos,noai,short,Webb filmed this. No AI.,WEBB FILMED THIS. NO AI.,live,factory/batch2/cosmos-real,false,PASS,https://youtu.be/tefemEcgfkc,,real-motion stitch
+b2-earth,noai,short,Earth is louder than AI,EARTH IS LOUDER THAN AI.,live,factory/batch2/earth-real,false,PASS,https://youtu.be/35trnsyObys,,real-motion stitch
+d03-sun-vanish,whatif,long+short,What If the Sun Vanished for 8 Minutes?,8 MINUTES OF FALSE SUNLIGHT,idea,,true,,,,
+d05-archive4,archive,long+2short,THE ARCHIVE IV — Oceans,EVERY FRAME WAS REAL,idea,,false,,,,Cinematic Asset Engine cache
+d07-gravity,whatif,long+short,What If Gravity Doubled Overnight?,YOU WEIGH 2X TOMORROW,idea,,true,,,,
+d09-rings,whatif,long+short,What If Earth Had Rings Like Saturn?,RINGS OVER YOUR CITY,idea,,true,,,,
+d11-archive5,archive,long+2short,THE ARCHIVE V — Cosmos,EVERY FRAME WAS REAL,idea,,false,,,,
+d13-oceans-boil,whatif,long+short,What If the Oceans Boiled?,THE SEA AT 100C,idea,,true,,,,
+d15-center,whatif,long+short,What If You Fell to Earth's Center?,42 MINUTES THROUGH EARTH,idea,,true,,,,remake proven topic real footage
+d17-archive6,archive,long+2short,THE ARCHIVE VI — Life,EVERY FRAME WAS REAL,idea,,false,,,,
+d19-moon-close,whatif,long+short,What If the Moon Were Twice as Close?,TIDES 8X HIGHER,idea,,true,,,,proven format 793-view Short
+d21-nuke-space,whatif,long+short,What If a Nuke Exploded in Space?,NO SOUND. ALL EMP.,idea,,true,,,,remake proven topic real footage
+d23-archive7,archive,long+2short,THE ARCHIVE VII — Humanity,EVERY FRAME WAS REAL,idea,,false,,,,
+d25-sun-close,whatif,long+short,What If the Sun Got Closer Every Minute?,1 KM CLOSER EVERY MINUTE,idea,,true,,,,remake proven topic real footage
+d27-backwards,whatif,long+short,What If Earth Spun Backwards?,SUNRISE IN THE WEST,idea,,true,,,,
+d29-archive8,archive,long+2short,THE ARCHIVE VIII — Return,EVERY FRAME WAS REAL,idea,,false,,,,

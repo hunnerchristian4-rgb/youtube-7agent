@@ -1,0 +1,32 @@
+[
+  {
+    "type": "video",
+    "start": 7.0,
+    "duration": 5.5,
+    "caption": "Cartwheel Galaxy, Webb"
+  },
+  {
+    "type": "video",
+    "start": 18.0,
+    "duration": 6.0,
+    "caption": "Horsehead Nebula zoom"
+  },
+  {
+    "type": "video",
+    "start": 30.0,
+    "duration": 5.5,
+    "caption": "Circinus Galaxy, real zoom"
+  },
+  {
+    "type": "video",
+    "start": 41.0,
+    "duration": 5.5,
+    "caption": "NGC 4889 galaxy"
+  },
+  {
+    "type": "video",
+    "start": 52.0,
+    "duration": 5.5,
+    "caption": "Milky Way over ALMA"
+  }
+]

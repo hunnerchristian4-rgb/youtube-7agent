@@ -1,0 +1,32 @@
+[
+  {
+    "type": "video",
+    "start": 97.0,
+    "duration": 6.0,
+    "caption": "Athirappally Falls, India"
+  },
+  {
+    "type": "video",
+    "start": 108.5,
+    "duration": 6.0,
+    "caption": "Cape Kiwanda coast"
+  },
+  {
+    "type": "video",
+    "start": 120.0,
+    "duration": 5.5,
+    "caption": "Waves after the storm"
+  },
+  {
+    "type": "video",
+    "start": 131.0,
+    "duration": 5.5,
+    "caption": "Clepsydra Geyser erupting"
+  },
+  {
+    "type": "video",
+    "start": 142.0,
+    "duration": 5.5,
+    "caption": "North Head Lighthouse"
+  }
+]

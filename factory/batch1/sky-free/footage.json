@@ -1,0 +1,32 @@
+[
+  {
+    "type": "video",
+    "start": 512.5,
+    "duration": 6.0,
+    "caption": "Sunrise, Lake Bled"
+  },
+  {
+    "type": "video",
+    "start": 524.0,
+    "duration": 5.5,
+    "caption": "Pacific sunset, real waves"
+  },
+  {
+    "type": "video",
+    "start": 535.0,
+    "duration": 5.5,
+    "caption": "Aurora over Manitoba spruce"
+  },
+  {
+    "type": "video",
+    "start": 546.0,
+    "duration": 5.5,
+    "caption": "Sunrise timelapse, 4K"
+  },
+  {
+    "type": "video",
+    "start": 562.5,
+    "duration": 6.0,
+    "caption": "Total lunar eclipse, real"
+  }
+]

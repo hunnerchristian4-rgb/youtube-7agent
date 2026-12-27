@@ -1,0 +1,32 @@
+[
+  {
+    "type": "video",
+    "start": 214.5,
+    "duration": 6.0,
+    "caption": "Emperor penguin, Antarctica"
+  },
+  {
+    "type": "video",
+    "start": 226.0,
+    "duration": 5.5,
+    "caption": "Blacktip sharks, real shallows"
+  },
+  {
+    "type": "video",
+    "start": 237.5,
+    "duration": 5.5,
+    "caption": "Dolphin pod from above"
+  },
+  {
+    "type": "video",
+    "start": 249.0,
+    "duration": 5.5,
+    "caption": "Humpback whales, aerial"
+  },
+  {
+    "type": "video",
+    "start": 265.5,
+    "duration": 5.5,
+    "caption": "Sea turtle on a real reef"
+  }
+]

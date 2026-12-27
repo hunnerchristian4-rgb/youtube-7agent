@@ -1,0 +1,32 @@
+[
+  {
+    "type": "video",
+    "start": 327.0,
+    "duration": 6.0,
+    "caption": "London, real timelapse"
+  },
+  {
+    "type": "video",
+    "start": 338.5,
+    "duration": 6.0,
+    "caption": "Jacobite steam train, Glenfinnan"
+  },
+  {
+    "type": "video",
+    "start": 350.0,
+    "duration": 5.5,
+    "caption": "Porto, Dom Luis bridge"
+  },
+  {
+    "type": "video",
+    "start": 361.0,
+    "duration": 5.5,
+    "caption": "A horse crosses real desert"
+  },
+  {
+    "type": "video",
+    "start": 372.0,
+    "duration": 5.5,
+    "caption": "London DLR, real time"
+  }
+]

@@ -1,2 +1,5 @@
 output/
 __pycache__/
+
+factory/**/*.mp4
+factory/**/*.jpg

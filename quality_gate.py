@@ -61,7 +61,8 @@ def check(pkg):
                 fails.append("footage manifest is stills-only (v1 slop pattern)")
         except Exception as e:
             fails.append(f"footage.json unreadable: {e}")
-    for kind, min_dur in (("long",60),("short",15)):
+    kinds = (("short",15),) if seo.get("kind")=="shorts-only" else (("long",60),("short",15))
+    for kind, min_dur in kinds:
         f = pkg/f"{kind}.mp4"
         if not f.exists(): fails.append(f"{kind}.mp4 missing"); continue
         info = probe(f)
@@ -70,7 +71,7 @@ def check(pkg):
         streams = info.get("streams",[])
         if dur < min_dur: fails.append(f"{kind} too short: {dur:.0f}s < {min_dur}s")
         if not any(s["codec_type"]=="audio" for s in streams):
-            fails.append(f"{kind} has no audio track (narration required)")
+            fails.append(f"{kind} has no audio track (narration/music required)")
         if not motion_ok(f, dur):
             fails.append(f"{kind} fails motion check (stills/Ken Burns suspected)")
     if not (pkg/"thumbnail.jpg").exists(): fails.append("thumbnail.jpg missing")
